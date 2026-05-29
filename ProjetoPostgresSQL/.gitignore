@@ -1,0 +1,5 @@
+#ingnorar arquvos de senha
+.env
+
+#ignora ambiente virtual
+venv

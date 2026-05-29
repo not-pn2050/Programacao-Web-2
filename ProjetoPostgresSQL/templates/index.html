@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+<body>
+    <main>
+
+    <hgroup>
+        <h1>Sistema de gestão de estoque</h1>
+        <p>Informe os atributos pedidos do itme para realizar o cadastro</p>
+    </hgroup>
+    <section id="formulario">
+        <form method="POST">
+            <div class="grid">
+                <label for="nome">Nome</label>
+                <input type="text" name="Nome" id="Nome" placeholder="Nome do produto" required>
+                <label for="preco">Preço</label>
+                <input type="number" name="preco" id="preco" placeholder="Preço: R$ 10.00" required>
+                <label for="quantidade">quantidade</label>
+                <input type="text" name="quantidade" id="quantidade" placeholder="Quantidade: '50'" required>
+            </div>
+            <button type="submit">Cadastrar produto</button>
+        </form>
+
+        
+    </section>
+    
+    <footer></footer>
+    </main>
+</body>
+</html>
